@@ -236,6 +236,10 @@ export default function TextRecognition({ lang = "de" }: Props) {
       <button type="button" className="btn btn-primary" onClick={run} disabled={busy}>
         {phase === "loading" ? t.loading : phase === "working" ? t.recognising(percent) : t.run}
       </button>
+      {/* The button text changes while it is disabled, which a screen reader does not announce; this line does (WCAG 4.1.3). */}
+      <p className="sr-only" role="status">
+        {phase === "loading" ? t.loading : phase === "working" ? t.recognising(percent) : ""}
+      </p>
 
       <Alert>{error}</Alert>
       <Alert tone="success">{status}</Alert>

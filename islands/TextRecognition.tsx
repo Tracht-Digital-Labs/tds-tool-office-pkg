@@ -213,7 +213,7 @@ export default function TextRecognition({ lang = "de" }: Props) {
           replacePreview(next);
         }}
       >
-        <span className="block text-xs opacity-60">{t.pdfHint}</span>
+        <span className="block text-xs opacity-70">{t.pdfHint}</span>
       </FileDropZone>
 
       {preview && (
@@ -275,7 +275,7 @@ export default function TextRecognition({ lang = "de" }: Props) {
         </div>
       )}
 
-      <p className="text-xs opacity-60">{t.note}</p>
+      <p className="text-xs opacity-70">{t.note}</p>
     </div>
   );
 }

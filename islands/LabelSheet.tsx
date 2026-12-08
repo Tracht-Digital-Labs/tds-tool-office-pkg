@@ -301,9 +301,9 @@ export default function LabelSheet({ lang = "de" }: Props) {
           placeholder={t.placeholder}
           onChange={(e) => setText(e.target.value)}
         />
-        <span className="mt-1 block text-xs opacity-60">{t.contentHint}</span>
+        <span className="mt-1 block text-xs opacity-70">{t.contentHint}</span>
         {parsed.length > 0 && (
-          <span className="mt-1 block text-xs opacity-60">{t.preview(parsed.length)}</span>
+          <span className="mt-1 block text-xs opacity-70">{t.preview(parsed.length)}</span>
         )}
       </label>
 
@@ -321,7 +321,7 @@ export default function LabelSheet({ lang = "de" }: Props) {
             // `perSheet`, so the number on screen was not the number used.
             onChange={(e) => setStartAt(Math.min(Math.max(1, Number(e.target.value) || 1), perSheet))}
           />
-          <span className="mt-1 block text-xs opacity-60">{t.startAtHint}</span>
+          <span className="mt-1 block text-xs opacity-70">{t.startAtHint}</span>
         </label>
 
         <label className="block text-sm">
@@ -357,14 +357,14 @@ export default function LabelSheet({ lang = "de" }: Props) {
           <input type="checkbox" checked={repeat} onChange={(e) => setRepeat(e.target.checked)} />
           <span>
             {t.repeat}
-            <span className="mt-0.5 block text-xs opacity-60">{t.repeatHint}</span>
+            <span className="mt-0.5 block text-xs opacity-70">{t.repeatHint}</span>
           </span>
         </label>
         <label className="flex items-start gap-2">
           <input type="checkbox" checked={guides} onChange={(e) => setGuides(e.target.checked)} />
           <span>
             {t.guides}
-            <span className="mt-0.5 block text-xs opacity-60">{t.guidesHint}</span>
+            <span className="mt-0.5 block text-xs opacity-70">{t.guidesHint}</span>
           </span>
         </label>
       </div>
@@ -376,7 +376,7 @@ export default function LabelSheet({ lang = "de" }: Props) {
       <Alert>{error}</Alert>
       <Alert tone="success">{status}</Alert>
 
-      <p className="text-xs opacity-60">{t.note}</p>
+      <p className="text-xs opacity-70">{t.note}</p>
     </div>
   );
 }

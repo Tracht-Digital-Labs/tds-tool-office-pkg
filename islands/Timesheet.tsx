@@ -394,7 +394,7 @@ export default function Timesheet({ lang = "de" }: Props) {
             {t.clear}
           </button>
         </div>
-        <p className="text-xs opacity-60">{t.fillHint}</p>
+        <p className="text-xs opacity-70">{t.fillHint}</p>
       </div>
 
       <table className="tds-table" tabIndex={0} role="region" aria-label={t.tableLabel}>
@@ -475,7 +475,7 @@ export default function Timesheet({ lang = "de" }: Props) {
       <Alert>{error}</Alert>
       <Alert tone="success">{status}</Alert>
 
-      <p className="text-xs opacity-60">{t.note}</p>
+      <p className="text-xs opacity-70">{t.note}</p>
     </div>
   );
 }

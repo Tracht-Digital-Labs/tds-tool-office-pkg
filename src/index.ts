@@ -34,19 +34,19 @@ export default defineToolPack({
     defineTool({
       id: "etiketten-drucken",
       slug: "etiketten-drucken",
-      name: "Etiketten drucken",
+      name: "Adressaufkleber und Etiketten drucken",
       category: "business",
       description:
-        "Adressaufkleber und Etiketten als druckfertiges PDF: gängige Bogenraster, eine Zeile je Etikett, wahlweise dieselbe Angabe auf allen Feldern.",
+        "Adressaufkleber und Etiketten als druckfertiges PDF: Raster für 10 bis 40 Etiketten je A4-Bogen, wahlweise dieselbe Adresse auf allen Feldern.",
       icon: "tags",
-      keywords: ["etiketten", "aufkleber", "adressen", "avery", "herma", "drucken"],
+      keywords: ["etiketten", "adressaufkleber", "adressetiketten", "aufkleber", "adressen", "avery", "herma", "drucken"],
       component: "@tracht-digital-labs/tds-tool-office/tools/LabelSheet.astro",
       premiumDefault: true,
       priceCentsDefault: 500,
       seo: {
-        title: "Etiketten drucken: Adressaufkleber als PDF",
+        title: "Adressaufkleber drucken: Etiketten als PDF erstellen",
         description:
-          "Etikettenbogen selbst erzeugen: Raster wählen, Adressen einfügen, PDF drucken. Passt auf gängige Bogen und läuft ohne Installation im Browser.",
+          "Adressaufkleber und Adressetiketten erstellen und als PDF drucken: Raster für A4-Bogen wie Avery 3475 oder L7160 wählen, Adressen einfügen, drucken.",
       },
     }),
     defineTool({
@@ -57,14 +57,14 @@ export default defineToolPack({
       description:
         "Arbeitszeitnachweis für einen Monat als PDF: Tage, Kommen und Gehen, Pause, Tages- und Monatssumme, Feld für beide Unterschriften.",
       icon: "clock",
-      keywords: ["stundenzettel", "arbeitszeit", "nachweis", "zeiterfassung", "monat"],
+      keywords: ["stundenzettel", "stundennachweis", "arbeitszeitnachweis", "arbeitszeit", "nachweis", "zeiterfassung", "monat"],
       component: "@tracht-digital-labs/tds-tool-office/tools/Timesheet.astro",
       premiumDefault: true,
       priceCentsDefault: 500,
       seo: {
-        title: "Stundenzettel erstellen: Arbeitszeitnachweis",
+        title: "Stundenzettel erstellen: Stundennachweis als PDF",
         description:
-          "Monatlichen Stundenzettel als PDF erstellen: Zeiten eintragen, Pausen abziehen, Summen werden gerechnet. Zum Ausdrucken und Unterschreiben.",
+          "Stundenzettel für einen Monat als PDF erstellen: Zeiten und Pausen eintragen, Summen werden gerechnet. Arbeitszeitnachweis zum Unterschreiben.",
       },
     }),
     defineTool({
@@ -88,7 +88,7 @@ export default defineToolPack({
   ],
   i18n: {
     de: {
-      "office.labels": "Etiketten drucken",
+      "office.labels": "Adressaufkleber und Etiketten drucken",
       "office.timesheet": "Stundenzettel",
       "office.ocr": "Texterkennung (OCR)",
     },

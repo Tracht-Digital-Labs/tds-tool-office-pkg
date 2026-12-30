@@ -57,14 +57,14 @@ export default defineToolPack({
       description:
         "Arbeitszeitnachweis für einen Monat als PDF: Tage, Kommen und Gehen, Pause, Tages- und Monatssumme, Feld für beide Unterschriften.",
       icon: "clock",
-      keywords: ["stundenzettel", "stundennachweis", "arbeitszeitnachweis", "arbeitszeit", "nachweis", "zeiterfassung", "monat"],
+      keywords: ["stundenzettel", "stundenzettel vorlage", "stundennachweis", "arbeitszeitnachweis", "arbeitszeit", "nachweis", "zeiterfassung", "monat"],
       component: "@tracht-digital-labs/tds-tool-office/tools/Timesheet.astro",
       premiumDefault: true,
       priceCentsDefault: 500,
       seo: {
-        title: "Stundenzettel erstellen: Stundennachweis als PDF",
+        title: "Stundenzettel-Vorlage als PDF: ausfüllen und drucken",
         description:
-          "Stundenzettel für einen Monat als PDF erstellen: Zeiten und Pausen eintragen, Summen werden gerechnet. Arbeitszeitnachweis zum Unterschreiben.",
+          "Stundenzettel-Vorlage für jeden Monat: Zeiten und Pausen eintragen, Summen werden gerechnet. Arbeitszeitnachweis als PDF zum Ausdrucken und Unterschreiben.",
       },
     }),
     defineTool({
